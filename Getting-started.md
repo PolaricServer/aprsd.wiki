@@ -1,0 +1,5 @@
+Polaric Server (aprsd) runs on a fairly standard JVM platform and the client (webapp2) runs on a fairly standard webserver (Apache 2 is currently supported). Deb packages are available to allow easy installation on several Linux distributions (Debian, Ubuntu, Raspbian, Armbian, etc..). Windows with Linux subsystem (With Debian or Ubuntu) should work as well. Though we support the Linux platform, it is probably not hard to port it to other Unix or Windows platforms.https://aprs.no/dokuwiki/doku.php/install.dev
+
+1. [Downloading and installing](https://aprs.no/dokuwiki/doku.php/install.dev) (how to get started).
+1. [Basic setup](https://aprs.no/dokuwiki/doku.php/basic_setup) of Polaric Server (web interface).
+1. [Using a Raspberry PI as a portable Polaric Server box](https://aprs.no/dokuwiki/doku.php/rpi-box) (with wireless router, radio-interface, igate, digipeater, …)
