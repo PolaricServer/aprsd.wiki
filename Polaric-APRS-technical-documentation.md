@@ -3,7 +3,8 @@ We plan to move the technical documentation here. A tentative outline is shown b
 
 ## Running Polaric Server
 1. Getting Started
-1. Concecpts and software architecture
+1. Concepts and features
+1. Software architecture
 1. Server (aprs) config reference
 ## Protocols and interfaces
 ### Client interface
